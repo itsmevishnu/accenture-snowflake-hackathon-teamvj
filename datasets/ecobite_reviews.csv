@@ -1,0 +1,101 @@
+review_id,customer_id,timestamp,language,product_category,channel,device_type,state_code,city,rating,review_text,helpful_votes,verified_purchase,aspect_tag,sentiment_label,toxicity_flag
+20282fe9-0c6b-48e0-9bcb-20373c8036ed,d08a4400-a167-4b82-849b-40333ab483ed,2025-12-06 02:15:00,en,Snacks,App,Tablet,VA,Norfolk,4,Website easy,2,True,availability,Neutral,False
+09f1c954-9a2d-4331-b193-76b66e3da215,aba115bb-0ec6-4c2e-8820-2b08ae8c69dc,2025-09-21 22:17:00,fr,Merchandise,Web,Mobile,TX,Austin,5,Value,1,True,service,Neutral,False
+a93bce4f-31a2-406f-90fa-09b62ad17790,2124786d-14d7-41b1-8b23-2894b038650d,2025-07-01 18:39:00,en,Snacks,Web,Mobile,NJ,Edison,5,"Promo code failed once, then worked. Minor annoyance.",2,False,ambience,Negative,False
+39c5f2bc-f327-42ee-bddb-fab00f1cd629,5b272e7d-5fff-4efa-82c0-558a8d72904e,2025-09-28 04:16:00,es,Coffee & Beverages,Email,Mobile,AZ,Tucson,5,Rich flavor,2,True,packaging,Positive,False
+08060383-1c74-4fbd-9330-8528419a31bc,45dfbdc8-6cd3-4362-a6c9-2e7bc3d28973,2025-10-21 21:15:00,fr,Bakery,Store,Tablet,VA,Richmond,5,Awesome,6,True,ambience,Positive,False
+1dc3ef68-20ca-44ef-8fa3-6c26675fba29,7b82f383-82e6-48ae-ab26-0c2c60ca4432,2025-07-21 20:55:00,en,Subscriptions,Store,Mobile,IL,Springfield,2,Decent,0,True,taste,Neutral,False
+e6d74075-4e13-40e9-b925-427194ee0f26,c0cf0fee-c02a-438d-8cba-752e85c2be35,2025-11-21 04:50:00,en,Snacks,Social,Desktop,MA,Boston,5,Hated it,3,False,portion,Negative,False
+5e03b40a-2594-4011-85a2-6db8f670b419,1d296142-79ac-4403-9e82-a3ee8c37199a,2025-08-20 03:13:00,en,Merchandise,Store,Mobile,IL,Naperville,4,Stale,4,True,app,Negative,False
+f1b00226-0969-4bfe-81e5-8eb087ccd968,26015cea-27c0-4b33-9ef2-83cf51acbd9c,2025-11-01 04:55:00,es,Coffee & Beverages,App,Mobile,NY,New York,5,Never again,1,True,portion,Negative,False
+d0920716-b690-40b2-8440-1ec974b17f05,d9f9341b-cc9e-40d3-a13f-7c69ae674723,2025-09-27 20:04:00,en,Bakery,Web,Desktop,OH,Columbus,3,Average,2,True,ambience,Neutral,False
+1a6ee318-0d7c-4912-894e-2e05b89c18cd,33b3e46b-bc6e-4ea1-920c-0fc40563b646,2025-10-16 13:58:00,en,Merchandise,Web,Mobile,WA,Tacoma,5,Stale,1,True,portion,Negative,False
+d0520c46-21ec-4600-bf20-00cc9095bdb3,bac552d6-d533-4d72-8c19-0e5447dd158b,2025-08-29 20:10:00,en,Coffee & Beverages,Social,Mobile,IL,Chicago,4,Subscription confusing,2,True,taste,Neutral,False
+5534e15d-a164-4592-9509-ec86a8a87a37,1e396100-f926-43ec-8151-871cbf57fb36,2025-07-27 10:02:00,es,Merchandise,Store,Desktop,GA,Savannah,2,App crashed,0,True,ambience,Negative,False
+c07eaf1c-2aea-4349-9120-72bc918033f4,2e5e35c7-eb1f-4348-9533-2631f3c2f020,2025-08-23 03:23:00,en,Subscriptions,Web,Mobile,WA,Tacoma,2,App crashed,4,True,taste,Negative,False
+7a4c49d3-79e7-4eef-9b42-997d46fc1645,71e49011-647e-437e-b1e0-1aa0bcf19c9d,2025-10-11 13:22:00,en,Bakery,Store,Desktop,FL,Orlando,4,Website lagged at peak hours. Retry worked on second attempt.,1,False,app,Neutral,False
+a492a0dc-b61b-444f-84b4-781569d5be1b,a53543fa-21c4-475a-a3ea-c0b877fcf8b5,2025-08-17 03:35:00,en,Coffee & Beverages,App,Mobile,NC,Charlotte,4,Satisfied,2,True,portion,Neutral,False
+93aab1b9-628f-4c72-806f-b6d7f45e9c08,f064cf15-b16f-4351-904d-8a869ff0e8d4,2025-11-24 23:34:00,en,Coffee & Beverages,App,Mobile,NC,Charlotte,3,Great price for the combo. Will buy again.,2,False,app,Positive,False
+60298452-8f9f-4584-8d72-f49568f3183a,d192022e-44e9-48b6-996d-adbebae10ed1,2025-08-12 17:39:00,en,Snacks,Email,Mobile,VA,Arlington,5,Unsatisfied,2,True,service,Negative,False
+34c69aff-fa93-47fc-a59a-354e8fdaec3c,79440033-3c82-4676-84d4-90f03dc3f9e8,2025-09-25 20:26:00,en,Subscriptions,App,Mobile,VA,Richmond,3,Bakery items felt fresh. The almond croissant stood out.,3,True,taste,Positive,False
+235ae5d2-f12e-461e-8b84-82a42098f050,26606982-7127-4911-9502-1af22cb5e41f,2025-11-01 17:56:00,en,Subscriptions,Social,Mobile,WA,Spokane,2,Crispy chips,2,True,ambience,Positive,False
+15e150f7-b97c-4170-b2bd-3ade6dd36097,0436ab79-f956-46a0-b5f5-5b6e5b011d8d,2025-10-26 14:31:00,en,Coffee & Beverages,Store,Mobile,CA,San Francisco,5,Temperature perfect,3,False,packaging,Positive,False
+24a04e62-8482-4631-8adb-a0859247a33f,19f60664-23dc-42ff-9c17-225e54d116b7,2025-09-24 08:13:00,en,Bakery,Store,Mobile,NY,Buffalo,4,In stock,4,False,availability,Neutral,False
+0d7c2509-4864-426e-b7ab-b81ce62cea47,8cf6609e-f95b-4564-8389-780417fc50b1,2025-07-05 08:16:00,en,Merchandise,Web,Mobile,AZ,Tucson,4,Overpriced,0,True,portion,Negative,False
+f6dbe6d9-dd54-4a52-8c4c-fff2a44cb225,8c2332a0-6092-4c24-81da-2d44ce1d9ac1,2025-12-05 03:32:00,en,Coffee & Beverages,Web,Desktop,NY,New York,1,In stock,1,False,taste,Neutral,False
+3223d597-4359-48e1-9470-8c93e0d9e340,9a4eb5e3-269e-4e99-91aa-8656204fe43c,2025-11-03 03:01:00,en,Bakery,Web,Mobile,VA,Norfolk,5,Pricey,0,True,ambience,Negative,False
+b256bc17-c2ed-47bf-8603-13086cb12972,2da47cf7-643e-4e2e-adee-d036282d67fa,2025-10-04 15:10:00,en,Snacks,Web,Mobile,TX,Dallas,5,Late delivery,2,False,packaging,Negative,False
+5aea7eb2-6f7a-4b5f-a268-2f249a3d561b,42b51052-2985-4463-9419-804fb61c1bd3,2025-11-04 18:45:00,es,Coffee & Beverages,Web,Mobile,MA,Boston,5,Checkout simple,5,False,ambience,Neutral,False
+f8c40a70-edca-42ed-a2aa-cac6bbc7efc0,2c85c93c-c5fa-45d0-9932-c75ed7be253f,2025-11-29 21:35:00,en,Merchandise,Web,Mobile,TX,Dallas,4,Loved the cappuccino. Foam was silky and the espresso had depth.,1,True,service,Positive,False
+311ebd86-8bce-436a-9d1d-288c89204336,2cd250b1-35c0-47f4-b406-5e93d9cefd31,2025-07-10 09:00:00,en,Subscriptions,Store,Mobile,FL,Orlando,2,Average,4,False,price,Neutral,False
+b94fb59a-6314-453e-b05e-137fdeb3494d,80d32098-e3ea-4fcb-b444-a692efc014a7,2025-10-10 03:44:00,en,Subscriptions,App,Mobile,AZ,Mesa,3,Cookie was too sweet. Would prefer a lighter recipe next time.,1,True,delivery,Neutral,False
+18d01c21-39f7-460e-b324-334c1bc91b51,2439dcb6-f3f7-4972-8f4a-dbaa72974bf6,2025-09-14 21:46:00,en,Subscriptions,Social,Mobile,NY,New York,5,Average,3,True,delivery,Neutral,False
+de83f114-bcf0-434e-8e8d-478817741143,861572f6-62bb-434a-aa25-0e6fe11cdf16,2025-06-24 16:40:00,en,Snacks,Web,Desktop,AZ,Phoenix,4,Overcooked,1,True,availability,Negative,False
+049d625e-37cf-4d8a-9da4-f2d032d56b0b,32d73158-ed51-471b-9925-0fd5103b11d4,2025-07-10 08:43:00,en,Snacks,Store,Mobile,NY,New York,4,Noise high,2,True,packaging,Neutral,False
+911ba3e8-4dd7-4eb8-9b76-1c69e91a1698,1890823e-9807-4a8b-bbf4-69df92aa857a,2025-08-24 20:57:00,es,Coffee & Beverages,App,Desktop,NC,Charlotte,5,Would buy again,2,True,delivery,Neutral,False
+3338d26c-3a35-49b9-b519-0ab2bfd1ba61,2c34f099-e7f2-4b8b-9f0c-92dff78ef7ef,2025-09-30 16:06:00,en,Coffee & Beverages,Web,Mobile,WA,Tacoma,4,Overcooked,2,True,ambience,Negative,False
+29b33c5f-69e6-44b9-b09b-96589fdf5815,fef8413d-1e9b-418e-a068-6eb03a1bffac,2025-12-12 03:42:00,en,Bakery,Store,Mobile,WA,Tacoma,4,No stock,3,False,packaging,Negative,False
+9cad4cf8-82e3-4875-b23c-9f06d9730e9c,26a37c85-904a-4097-8c31-d366631670d2,2025-08-29 02:33:00,es,Bakery,Web,Tablet,IL,Naperville,3,Crowded,2,True,app,Negative,False
+67b1f594-7afc-462b-a2c9-18230c4f9758,9d6c26c8-f2af-4dd7-9277-b9c53bbe554d,2025-11-05 02:36:00,en,Bakery,App,Mobile,NC,Durham,4,Coupon worked,3,True,price,Neutral,False
+f2506b7b-e65d-4481-a6b3-e68548afdd42,82075e4f-9dff-45d9-855b-00ec8e71fb22,2025-11-16 08:18:00,es,Bakery,Store,Mobile,CA,San Diego,4,Packaging damaged,3,True,availability,Negative,False
+e5782bdf-4887-4a6e-83cc-ca723545d604,d9d21808-86a1-4043-8e80-1ad04ccc7636,2025-07-07 16:41:00,en,Coffee & Beverages,App,Mobile,AZ,Tucson,4,Website slow,5,False,packaging,Negative,False
+78adf3a4-ff96-4cd1-9195-5b3bb6fef2ae,c48b1f02-03c6-4584-85d1-5ffc01f9678d,2025-07-05 23:47:00,en,Merchandise,Store,Desktop,VA,Norfolk,3,Late delivery,2,True,packaging,Negative,False
+cd4cd381-11ed-40f0-9257-eba554a37677,43c56850-417c-4e82-9f93-81f0c532d570,2025-09-06 20:46:00,en,Snacks,Web,Mobile,AZ,Phoenix,4,Coffee bitter,2,True,service,Neutral,False
+fc3f1ed5-d89d-4d57-ac14-b285edf9afdb,01461715-2fce-4988-b76b-d7d240b66236,2025-08-24 08:02:00,en,Snacks,Store,Mobile,GA,Atlanta,4,Website slow,2,True,service,Negative,False
+d4e68117-119c-4bfd-a4ad-93c075fb3480,f1e9b9f3-4c6a-4a09-8931-f09ea0674ac7,2025-10-04 15:31:00,en,Bakery,Store,Mobile,NJ,Newark,5,Too cold,0,False,app,Negative,False
+3d833d53-0ede-4c67-93ee-0c97c6aaa260,268d8f3c-e54d-40e9-af0a-66023ce12ad2,2025-07-21 00:36:00,en,Snacks,App,Mobile,NC,Raleigh,3,Fresh,4,True,app,Positive,False
+c3218439-c7d8-46b8-b133-7cf82312629d,25789d3a-b247-4e3c-b8bf-4f3434f693f7,2025-07-30 21:26:00,en,Subscriptions,Web,Mobile,IL,Chicago,5,Average,2,True,delivery,Neutral,False
+fc6b09b1-752f-44aa-99f3-3f7a61e3c095,ed9bf307-6b95-4150-9eff-948e8c332390,2025-06-26 18:20:00,en,Coffee & Beverages,Store,Desktop,VA,Norfolk,3,Subscription rocks,0,True,delivery,Neutral,False
+e7601158-6ebf-4504-91b3-baabbf6573a4,99ec8714-77ef-4a5f-9104-91a3a5963c1c,2025-12-09 08:20:00,es,Coffee & Beverages,Store,Mobile,NY,New York,4,Merch quality is solid. Mug feels durable and premium.,0,True,portion,Neutral,False
+56f1b041-9ee6-47fb-805f-348e89b97a6e,75f6127b-9b77-4df7-9cd6-3047dfad06c6,2025-08-16 23:08:00,en,Snacks,Store,Mobile,TX,Houston,4,Coffee bitter,1,False,delivery,Neutral,False
+5a343585-7ed7-4a12-8751-aeee061bc401,9d0ded49-412f-4c8d-be23-3da537e3dc90,2025-09-17 12:30:00,en,Merchandise,Store,Mobile,FL,Miami,3,Bland taste,4,True,service,Negative,False
+8ef5187a-667b-4ba0-b966-2d546b6af7bb,7ef65a4c-9ac2-469c-8cae-6921ac5a4bf8,2025-09-23 14:02:00,en,Bakery,Social,Tablet,OH,Columbus,5,Too cold,1,True,ambience,Negative,False
+ef85844c-e426-4798-9ecd-32b5ed0d888d,c4fd5945-60a2-428c-9bf8-7a7c6653513b,2025-12-13 21:33:00,en,Snacks,Web,Mobile,TX,Dallas,3,Great price for the combo. Will buy again.,2,True,portion,Positive,False
+e12c6233-8f49-4c8d-a983-5d0b6066b17e,9e3b81c5-9ef0-41a6-8496-e4ad43a5bdcc,2025-07-26 04:06:00,en,Subscriptions,Social,Mobile,GA,Atlanta,4,Soggy croissant,1,True,packaging,Neutral,False
+f0945e81-f76b-4d93-a96b-0b9af0068d81,be0ba6b7-f8b3-4219-af2e-ba4737d4a355,2025-07-24 11:29:00,en,Bakery,Email,Mobile,MA,Cambridge,3,Messy,1,False,ambience,Negative,False
+882395da-d19a-4dd5-963f-40ae3bdb4212,8e6382fe-2cb4-4004-808f-f0a97efda29c,2025-10-08 16:37:00,en,Subscriptions,App,Mobile,PA,Pittsburgh,5,Coffee perfect,3,True,portion,Positive,False
+da7634c5-93e5-46c2-8b8e-bbb9b52da389,f666a0cc-095a-4c46-ab65-800af7211851,2025-07-16 23:46:00,en,Coffee & Beverages,Email,Mobile,MA,Boston,3,Stale,3,True,ambience,Negative,False
+d4b5cfde-5cf7-4f3d-b17b-6b94f5f56643,642bead0-068b-4eea-87c5-902306acb90a,2025-07-09 02:01:00,en,Snacks,App,Desktop,FL,Orlando,2,Messy,3,True,taste,Negative,False
+4832db2d-c17b-49e1-937d-7eccc2fa4204,ab6a1fe1-4dfe-4876-a3df-ef63aecf9cc7,2025-10-17 12:32:00,en,Subscriptions,Web,Mobile,OH,Cincinnati,2,Website easy,1,True,portion,Neutral,False
+9838ddf1-073e-44a2-bd78-079c89398321,a6606a33-27cf-4211-81e6-e73fa1d11b0e,2025-11-07 23:34:00,es,Subscriptions,Web,Desktop,GA,Savannah,4,Stale,1,True,portion,Negative,False
+a1b4bede-ab81-4891-82e8-4ccdf9f793fc,4c18e7c6-59a5-4da0-9ce1-65eacfa09f40,2025-09-17 14:16:00,en,Bakery,Web,Desktop,GA,Atlanta,3,Delicious,1,True,price,Positive,False
+c8f9c9b1-e5ec-4d45-993c-d2a3097f1e86,d575aa0c-eda7-4bf0-921f-a5cc34506bf0,2025-12-07 18:28:00,en,Merchandise,Store,Mobile,NC,Durham,5,Friendly staff,0,True,service,Neutral,False
+b3a7d912-ba49-40f1-982e-e5710474cd42,d47d1864-1329-4a5f-bece-7745a10c22d8,2025-09-09 11:26:00,en,Subscriptions,Store,Mobile,WA,Spokane,5,Accurate,4,False,price,Positive,False
+037e16c2-080f-4014-80bb-02de74e896d1,fad63fa8-3643-42af-a1e1-daee106e646d,2025-09-15 04:39:00,en,Snacks,Store,Mobile,TX,Dallas,4,Subscription confusing,0,True,availability,Neutral,False
+ca4b7d24-41d0-4b4f-9650-19a69e872bd0,4cc4d22d-3f10-42ad-aa5c-80561beb30fd,2025-07-01 19:44:00,en,Coffee & Beverages,Store,Tablet,NY,Albany,3,Undercooked,0,True,packaging,Negative,False
+6bd5f534-976f-4db2-b390-f72bd2ce63fc,0923b8a9-aad6-4010-8cb0-bde2163398d8,2025-06-29 19:35:00,en,Snacks,App,Mobile,AZ,Phoenix,5,Delicious,2,True,price,Positive,False
+05582a76-e595-4f1c-9d59-d792eff59cb2,2bd77975-78e4-4b0a-8c99-65127148e606,2025-07-22 13:05:00,fr,Subscriptions,App,Tablet,NY,Albany,3,Clean store,1,True,app,Neutral,False
+3c5d8ba5-da94-4d75-8d11-4baf5e3daabd,d63e986a-0282-449b-8af1-fc18b63db814,2025-08-24 20:23:00,en,Bakery,Store,Desktop,PA,Erie,3,Unsatisfied,1,True,availability,Negative,False
+24edb883-cb57-42e7-95d4-d3697e5b71a2,307a8f4f-a9c8-47de-89a5-38fbe9a1fb89,2025-12-04 08:19:00,en,Snacks,Web,Mobile,TX,Dallas,5,Messy,2,True,service,Negative,False
+ca50c4df-f9e9-439e-b27c-fe398d7e1d29,a71f939f-1877-4521-bdcc-0b21933f7657,2025-09-05 14:42:00,en,Coffee & Beverages,Email,Mobile,TX,Dallas,5,Merch quality is solid. Mug feels durable and premium.,1,False,price,Neutral,False
+0c352a53-70ec-4c9b-9da3-ed0bb1118cc6,0cf63dcf-4b29-4a73-a249-3f8e56b78eb3,2025-07-02 20:59:00,en,Snacks,Web,Tablet,AZ,Mesa,5,Cookie was too sweet. Would prefer a lighter recipe next time.,3,False,service,Neutral,False
+8c198898-1ced-4aad-8ed4-7eb884d68f61,a4b84e20-85ed-4152-9d5f-d5d876a6a85b,2025-09-27 12:00:00,en,Subscriptions,Email,Mobile,MA,Cambridge,5,Fast delivery,1,False,service,Neutral,False
+1b1a8f5d-1daa-48da-b665-f1f4dde3204e,2059f244-9b96-4e19-b1a0-075caad84547,2025-10-21 03:07:00,fr,Merchandise,Web,Desktop,TX,Dallas,4,Watery,1,True,taste,Negative,False
+07c4b0ca-ff0e-49a2-828c-89ff5f397fc2,b0588146-3159-4727-9d2d-ce44f8433caa,2025-08-21 03:08:00,en,Coffee & Beverages,Store,Mobile,TX,Houston,4,Messy,1,True,service,Negative,False
+88496594-0b31-448c-b00c-746cbcdc88db,87446bba-05d6-4cd9-bc4d-1badec10c2f6,2025-09-23 21:03:00,en,Bakery,Store,Mobile,PA,Pittsburgh,4,Merch quality is solid. Mug feels durable and premium.,0,True,portion,Neutral,False
+fae23751-ed8f-4133-a08b-7ae9b36c2959,8aa50245-153c-4ba4-b88a-a6ecf29ead82,2025-12-15 16:20:00,en,Merchandise,App,Desktop,GA,Atlanta,5,Website lagged at peak hours. Retry worked on second attempt.,2,False,service,Neutral,False
+69a16ed5-9290-4b33-a74e-fd9f1d0b6873,e3544b30-a8b8-4dec-a69f-bd08487b475b,2025-10-02 09:28:00,en,Subscriptions,Store,Desktop,NJ,Jersey City,4,Checkout failed,2,True,taste,Negative,False
+522b0d38-1054-4fd9-b4aa-3cfcfa7cdeb9,4f738bf5-6a06-430f-ad7e-1d419cad9119,2025-11-04 18:09:00,fr,Coffee & Beverages,App,Mobile,NJ,Jersey City,4,Smooth,3,False,ambience,Positive,False
+05cbd065-4769-48c8-bde7-7077ec42fa10,a3978844-431d-4153-822c-33a6c78183af,2025-08-18 07:10:00,en,Bakery,Store,Mobile,MA,Worcester,3,Worth it,2,True,packaging,Positive,False
+deefda9a-04ec-44aa-a388-f3d4c97766e7,cfb804f0-215b-4000-8755-35fd9ea6cac2,2025-06-28 05:08:00,en,Subscriptions,Web,Mobile,TX,Houston,4,Pickup was fast. Order was ready before the ETA.,0,True,delivery,Neutral,False
+323a24f1-4cff-425e-9e94-ae6ec80c2e0c,3083da11-5814-4ff0-8576-24ef68f27dc4,2025-12-09 09:47:00,en,Coffee & Beverages,App,Mobile,AZ,Mesa,3,Coupon worked,1,True,portion,Neutral,False
+74f8711a-4e6a-4f6e-9120-7f37afc3bbfe,8a7c8f18-dc25-494a-a395-c77fb06a9766,2025-08-07 02:54:00,en,Bakery,App,Mobile,OH,Cincinnati,4,Noise high,0,False,portion,Neutral,False
+a588e333-927a-4439-af78-fa359421e5f6,50aad52c-a6f3-4061-a16a-173d39fa0aae,2025-07-29 13:22:00,en,Subscriptions,Web,Desktop,WA,Seattle,3,Late delivery,2,False,app,Negative,False
+ebbe600d-484d-4001-8758-bcbfc154b441,e82c2be2-9216-4d66-9e7b-331ce0ea66bf,2025-10-21 10:18:00,fr,Merchandise,App,Mobile,VA,Norfolk,4,Great value,4,True,portion,Positive,False
+9c5f980f-0297-4ef8-b110-1d266aeec619,90748cb6-23d1-4bbc-a8ce-ab752c4d5cf6,2025-12-11 09:41:00,en,Subscriptions,Store,Mobile,IL,Springfield,4,Website easy,2,True,delivery,Neutral,False
+055fdec3-755b-4581-9029-5379f676aed9,7e613e2f-1c60-4af5-bb7b-26ab01d05e69,2025-11-23 14:30:00,fr,Snacks,Web,Mobile,NJ,Newark,5,Decent,2,True,availability,Neutral,False
+892aa3d9-2f10-4d31-8355-2d3bbd31db64,0bd622e1-a07e-4cee-8dda-f0eee2ec8c82,2025-07-21 17:08:00,en,Snacks,Email,Desktop,IL,Springfield,4,Would buy again,1,True,ambience,Neutral,False
+19357bb3-05a0-42fe-9939-a5a0eef09efa,48f62337-f4eb-4c8d-b00a-9b65d697e2fb,2025-09-11 20:33:00,en,Merchandise,App,Desktop,TX,Austin,5,App smooth,1,True,portion,Positive,False
+086d4972-f492-4d8c-be47-b4fbbe51b900,a5161e85-e2f1-4633-846e-e9993f528727,2025-09-24 08:11:00,en,Bakery,App,Mobile,IL,Springfield,3,Never again,2,False,delivery,Negative,False
+5a7bb3e9-eefb-4c49-b3a4-7380eafc9cf7,c7b7c004-de2e-477a-aa2c-6f4879bd7b99,2025-12-04 13:38:00,en,Subscriptions,App,Desktop,WA,Seattle,4,Ambience nice,0,True,delivery,Neutral,False
+2dc21d47-11dd-47b0-b3ce-9e0c724e25d3,cc5e088f-1f96-4a71-860e-59f9e2607bde,2025-07-12 22:56:00,en,Subscriptions,Web,Mobile,CA,Los Angeles,2,Coupon worked,2,False,ambience,Neutral,False
+58629fb5-d972-4923-9a4d-2a6093126175,101e60b8-fc2d-441e-9ed0-7aed01f681c5,2025-08-03 06:33:00,en,Subscriptions,Web,Desktop,IL,Springfield,4,Coupon failed,1,True,delivery,Negative,False
+636d66b4-af1d-4b09-bf9d-6bc065c823de,4015a317-3b2c-4ac3-a367-7b188b22fa47,2025-11-15 19:41:00,en,Bakery,Store,Mobile,FL,Tampa,3,Late delivery,1,False,service,Negative,False
+47ea9784-1e00-462f-84e0-28a7ce21afa6,f68acc38-0920-4ac0-9e77-3e9f63c45a18,2025-07-29 23:48:00,en,Subscriptions,Store,Desktop,NY,New York,2,Great price for the combo. Will buy again.,1,True,packaging,Positive,False
+6fbc00b7-96eb-4281-ac3a-73c775119d86,b37352ff-a8c6-4e13-a3dc-b1e490e24dab,2025-08-09 02:44:00,en,Snacks,Email,Mobile,CA,Sacramento,5,Undercooked,1,True,app,Negative,False
+da078d8c-eec8-481b-8f82-4c4bac2408b4,b4827a45-6c40-43ed-8522-0399e5548689,2025-09-05 21:56:00,fr,Coffee & Beverages,Web,Desktop,NC,Raleigh,5,Temperature perfect,1,True,delivery,Positive,False
+47ce8cb5-ae45-4b83-9757-04e02adc5914,ac40f800-ca8b-4486-811f-a183f504a203,2025-07-15 07:55:00,en,Subscriptions,Web,Tablet,MA,Cambridge,4,In stock,2,True,delivery,Neutral,False
+55c771f5-e8a1-405c-b2a1-62b06425b236,7f90a1b6-fd59-464c-9d85-d852603f9cb0,2025-07-24 22:04:00,en,Snacks,App,Mobile,AZ,Mesa,5,Barista nailed the temperature. Perfect for a rainy day.,2,True,delivery,Positive,False
+4ad59aab-04ff-45a4-b87f-631113f5384e,d13db5e4-a8a8-4979-a8a9-1f6083f7f108,2025-11-11 18:15:00,en,Merchandise,Store,Mobile,GA,Savannah,5,Barista nailed the temperature. Perfect for a rainy day.,0,True,delivery,Positive,False
+1d919a71-fdc3-453f-b11a-233f2920b1ed,c7c1d830-5a4d-42f1-b68d-267b169ff8b7,2025-07-17 23:31:00,en,Snacks,Web,Mobile,OH,Columbus,3,In stock,5,True,packaging,Neutral,False
+3977d314-0957-4562-a301-01bc34f55c95,5496ed3e-b3c9-4ae3-848c-9b5e6114c31a,2025-07-21 09:49:00,en,Coffee & Beverages,Web,Desktop,WA,Spokane,4,Quick pickup,2,True,service,Neutral,False
